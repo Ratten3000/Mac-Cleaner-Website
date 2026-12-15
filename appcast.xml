@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle"><channel><title>Mac Cleaner</title>
+<item><title>Mac Cleaner 2.1.2</title><sparkle:version>5</sparkle:version><sparkle:shortVersionString>2.1.2</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<p>Neu: Hinweis beim ersten Start (Menüleisten-Symbol, Beenden, Updates). Duplikate zeigen Datum und Uhrzeit und erklären, dass die Dateien inhaltlich identisch sind. Die Cloud-Bereinigung weist darauf hin, dass sie nur iCloud Drive bereinigt.</p>]]></description>
+<enclosure url="https://github.com/Ratten3000/Mac-Cleaner-Website/releases/download/v2.0-test/Mac-Cleaner-2.1.2.dmg" type="application/octet-stream" sparkle:edSignature="CEQ28qdCeAD+s+pxbTNfCjxq50JHY22NMaC0Y0LaztN8ZrqJeuqcPmO0DnnRyEzACHBduLP5+yUsksV6td79Cg==" length="4001880" /></item>
 <item><title>Mac Cleaner 2.1.1</title><sparkle:version>4</sparkle:version><sparkle:shortVersionString>2.1.1</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
 <description><![CDATA[<p>Duplikate: Der Nextcloud-Schalter ist jetzt immer sichtbar und findet Ordner auch in Kleinschreibung. Mit „Nextcloud-Ordner wählen …“ lässt sich ein beliebiger Ordner angeben.</p>]]></description>
