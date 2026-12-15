@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle"><channel><title>Mac Cleaner</title>
+<item><title>Mac Cleaner 2.1.1</title><sparkle:version>4</sparkle:version><sparkle:shortVersionString>2.1.1</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<p>Duplikate: Der Nextcloud-Schalter ist jetzt immer sichtbar und findet Ordner auch in Kleinschreibung. Mit „Nextcloud-Ordner wählen …“ lässt sich ein beliebiger Ordner angeben.</p>]]></description>
+<enclosure url="https://github.com/Ratten3000/Mac-Cleaner-Website/releases/download/v2.0-test/Mac-Cleaner-2.1.1.dmg" type="application/octet-stream" sparkle:edSignature="kqfwAE+zG8isNYo1MByEvYpqe6wNOH2BjzQw0SrEKPw2yhkLQ19aJB6EYIwTfgV2I+DKNpYqo8WhLcem9B8UBQ==" length="3983870" /></item>
 <item><title>Mac Cleaner 2.1</title><sparkle:version>3</sparkle:version><sparkle:shortVersionString>2.1</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
 <description><![CDATA[<p>Mac Cleaner sucht ab jetzt selbst nach neuen Versionen und installiert sie auf Wunsch automatisch.</p>]]></description>
