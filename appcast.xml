@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle"><channel><title>Mac Cleaner</title>
+<item><title>Mac Cleaner 2.2.0</title><sparkle:version>6</sparkle:version><sparkle:shortVersionString>2.2.0</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<p>Neu: Die Cloud-Bereinigung zeigt jetzt auch Dropbox, OneDrive, Google Drive, Nextcloud und weitere Dienste. Weil das Löschen dort auch online wirkt, warnt Mac Cleaner vor jedem Löschen. Außerdem lassen sich die Prozesse in der Übersicht nach Energie sortieren, und der Sicherheitscheck prüft zusätzlich Konfigurationsprofile, Proxy-Einstellungen, die hosts-Datei und Programme, die im Netzwerk auf Verbindungen warten. Alles läuft weiter lokal auf deinem Mac.</p>]]></description>
+<enclosure url="https://github.com/Ratten3000/Mac-Cleaner-Website/releases/download/v2.0-test/Mac-Cleaner-2.2.0.dmg" type="application/octet-stream" sparkle:edSignature="d+o1KoQ2VCTW6GXpwGg8wExAC8BCJXTGQ9BY5qWMlUF4uvY+SYRUBlkYevxilaB0ALtEhXvAQ7Pzet525RxSAQ==" length="4060182" /></item>
 <item><title>Mac Cleaner 2.1.2</title><sparkle:version>5</sparkle:version><sparkle:shortVersionString>2.1.2</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
 <description><![CDATA[<p>Neu: Hinweis beim ersten Start (Menüleisten-Symbol, Beenden, Updates). Duplikate zeigen Datum und Uhrzeit und erklären, dass die Dateien inhaltlich identisch sind. Die Cloud-Bereinigung weist darauf hin, dass sie nur iCloud Drive bereinigt.</p>]]></description>
