@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle"><channel><title>Mac Cleaner</title>
+<item><title>Mac Cleaner 2.2.1</title><sparkle:version>7</sparkle:version><sparkle:shortVersionString>2.2.1</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<p>Neu bei den Duplikaten: Dateien in Projektordnern (zum Beispiel „Links“ verpackter Druckprojekte) sind markiert und werden nie vorausgewählt, damit Projekte nicht unvollständig werden. Außerdem lassen sich Ordner von der Duplikate-Suche ausschließen, und die Warnung zum Löschen in Cloud-Ordnern ist deutlicher.</p>]]></description>
+<enclosure url="https://github.com/Ratten3000/Mac-Cleaner-Website/releases/download/v2.0-test/Mac-Cleaner-2.2.1.dmg" type="application/octet-stream" sparkle:edSignature="qw0Wx5xmLw+lhvnEWVVJLy7yXMO3Qfd9kNxZzZEgf3z7HF8aV/lNQCrPld0k2jPabHtQhm71ZuilxwKO+lAdBA==" length="4086414" /></item>
 <item><title>Mac Cleaner 2.2.0</title><sparkle:version>6</sparkle:version><sparkle:shortVersionString>2.2.0</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
 <description><![CDATA[<p>Neu: Die Cloud-Bereinigung zeigt jetzt auch Dropbox, OneDrive, Google Drive, Nextcloud und weitere Dienste. Weil das Löschen dort auch online wirkt, warnt Mac Cleaner vor jedem Löschen. Außerdem lassen sich die Prozesse in der Übersicht nach Energie sortieren, und der Sicherheitscheck prüft zusätzlich Konfigurationsprofile, Proxy-Einstellungen, die hosts-Datei und Programme, die im Netzwerk auf Verbindungen warten. Alles läuft weiter lokal auf deinem Mac.</p>]]></description>
