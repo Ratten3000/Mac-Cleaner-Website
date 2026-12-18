@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle"><channel><title>Mac Cleaner</title>
+<item><title>Mac Cleaner 2.3.2</title><sparkle:version>13</sparkle:version><sparkle:shortVersionString>2.3.2</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<p>Neu auf der Seite „Schutz“: eine Übersicht mit drei Bereichen – Kritische Warnungen, Empfehlungen und bewusst ignorierte Hinweise. Kritische Warnungen lassen sich nicht ausblenden, Empfehlungen einzeln ignorieren. Ignorierte Hinweise stehen in einer eigenen Liste und lassen sich dort oder unter Einstellungen jederzeit wieder einblenden.</p>]]></description>
+<enclosure url="https://github.com/Ratten3000/Mac-Cleaner-Website/releases/download/v2.0-test/Mac-Cleaner-2.3.2-Intel.dmg" type="application/octet-stream" sparkle:edSignature="h8szY2unJohIXtoHuun1unOrE9V1vhcaltWrk2Ks/8QinJu5fg1V7mRsFiwwIB03bb6WwvEyRPB0xEOcs1QNDg==" length="4311946" /></item>
 <item><title>Mac Cleaner 2.3.1</title><sparkle:version>11</sparkle:version><sparkle:shortVersionString>2.3.1</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
 <description><![CDATA[<p>Neu: Die Hinweise im Smart Scan und auf der Seite „Schutz“ lassen sich jetzt einzeln dauerhaft ignorieren (zum Beispiel „FileVault ist nicht aktiviert“). Unter Einstellungen → Ignorierte Hinweise kannst du sie jederzeit wieder einblenden. Außerdem ist die Schrift der Unterpunkte in der Seitenleiste etwas größer.</p>]]></description>
