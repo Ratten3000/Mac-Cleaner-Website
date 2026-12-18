@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle"><channel><title>Mac Cleaner</title>
+<item><title>Mac Cleaner 2.3.0</title><sparkle:version>9</sparkle:version><sparkle:shortVersionString>2.3.0</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<p>Neues Design: dunkler Hintergrund mit leuchtenden Karten, eine Seitenleiste mit aufklappbaren Gruppen (Aufräumen, Schutz, Programme, Dateien, Extras) und eine Kachel-Übersicht, über die du mit einem Klick in jeden Bereich kommst. Unter Einstellungen → Aussehen kannst du jederzeit zum klassischen Design zurückwechseln und Hell, Dunkel oder System wählen.</p>]]></description>
+<enclosure url="https://github.com/Ratten3000/Mac-Cleaner-Website/releases/download/v2.0-test/Mac-Cleaner-2.3.0-Intel.dmg" type="application/octet-stream" sparkle:edSignature="Z9wblT04ExmNkAnH7JmUaQbKhQ/goFEwq2lTdwPFe6A/u6ZbZlZpiuwonsDXLocV9hA8hx2Uz1Wxiue5RKoXBw==" length="4284653" /></item>
 <item><title>Mac Cleaner 2.2.1</title><sparkle:version>8</sparkle:version><sparkle:shortVersionString>2.2.1</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
 <description><![CDATA[<p>Neu bei den Duplikaten: Dateien in Projektordnern (zum Beispiel „Links“ verpackter Druckprojekte) sind markiert und werden nie vorausgewählt, damit Projekte nicht unvollständig werden. Außerdem lassen sich Ordner von der Duplikate-Suche ausschließen, und die Warnung zum Löschen in Cloud-Ordnern ist deutlicher.</p>]]></description>
