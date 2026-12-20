@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle"><channel><title>Mac Cleaner</title>
+<item><title>Mac Cleaner 2.3.4</title><sparkle:version>14</sparkle:version><sparkle:shortVersionString>2.3.4</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<p>Neu in der E-Mail-Bereinigung: Mit dem Haken „Endgültig löschen“ verschiebt Mac Cleaner die Mails nicht nur in den Papierkorb, sondern leert danach den Papierkorb in Mail in allen Accounts. Dabei werden auch Mails gelöscht, die schon im Papierkorb lagen, und das lässt sich nicht rückgängig machen. Ohne den Haken bleibt alles wie bisher. Beim ersten Mal fragt macOS nach der Freigabe unter Datenschutz &amp; Sicherheit → Bedienungshilfen.</p>]]></description>
+<enclosure url="https://github.com/Ratten3000/Mac-Cleaner-Website/releases/download/v2.0-test/Mac-Cleaner-2.3.4.dmg" type="application/octet-stream" sparkle:edSignature="2+65Us/YivsC7njuGo+8vp+9pjJJpbyWcVRFJ96a8MjW1eWkfRhdFMtgaXy9wsUYdI2lU0p3uaJNUq0N1roODg==" length="4206700" /></item>
 <item><title>Mac Cleaner 2.3.3</title><sparkle:version>13</sparkle:version><sparkle:shortVersionString>2.3.3</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
 <description><![CDATA[<p>Neu: Unter Einstellungen → Löschen kannst du wählen, ob Mac Cleaner Dateien in den Papierkorb verschiebt (Standard) oder direkt endgültig löscht. Außerdem sind die Finder-Seitenleiste, Favoriten und Tags jetzt zuverlässig geschützt: Die Bereinigung des Download-Verlaufs lässt sie unangetastet. Und das Aufräumen von Mails eines Absenders im E-Mail-Bereich funktioniert wieder.</p>]]></description>
