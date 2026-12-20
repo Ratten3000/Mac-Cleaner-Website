@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle"><channel><title>Mac Cleaner</title>
+<item><title>Mac Cleaner 2.3.3</title><sparkle:version>14</sparkle:version><sparkle:shortVersionString>2.3.3</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<p>Neu: Unter Einstellungen → Löschen kannst du wählen, ob Mac Cleaner Dateien in den Papierkorb verschiebt (Standard) oder direkt endgültig löscht. Außerdem sind die Finder-Seitenleiste, Favoriten und Tags jetzt zuverlässig geschützt: Die Bereinigung des Download-Verlaufs lässt sie unangetastet. Und das Aufräumen von Mails eines Absenders im E-Mail-Bereich funktioniert wieder.</p>]]></description>
+<enclosure url="https://github.com/Ratten3000/Mac-Cleaner-Website/releases/download/v2.0-test/Mac-Cleaner-2.3.3-Intel.dmg" type="application/octet-stream" sparkle:edSignature="pTqXKBhNys2cyC7OJj9PZaF2HjYT5t3PovpPW/l5vJzDPrQhtynTuyRwJJ1+2877E4CjEcThTIWidC99jU32BA==" length="4319026" /></item>
 <item><title>Mac Cleaner 2.3.2</title><sparkle:version>13</sparkle:version><sparkle:shortVersionString>2.3.2</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
 <description><![CDATA[<p>Neu auf der Seite „Schutz“: eine Übersicht mit drei Bereichen – Kritische Warnungen, Empfehlungen und bewusst ignorierte Hinweise. Kritische Warnungen lassen sich nicht ausblenden, Empfehlungen einzeln ignorieren. Ignorierte Hinweise stehen in einer eigenen Liste und lassen sich dort oder unter Einstellungen jederzeit wieder einblenden.</p>]]></description>
