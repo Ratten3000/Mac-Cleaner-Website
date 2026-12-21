@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle"><channel><title>Mac Cleaner</title>
+<item><title>Mac Cleaner 2.3.5</title><sparkle:version>15</sparkle:version><sparkle:shortVersionString>2.3.5</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<p>Neu: eigene Bereiche für KI-Apps (Claude, ChatGPT, Codex, Cursor) im Systemmüll. Ihren Cache kannst du aufräumen, die Arbeitsdaten werden nur angezeigt. Vor dem endgültigen Löschen von Mails steht jetzt deutlich, dass der Papierkorb aller Accounts geleert wird, und andere Bestätigungen nennen den Papierkorb nur noch, wenn er wirklich geleert wird.</p>]]></description>
+<enclosure url="https://github.com/Ratten3000/Mac-Cleaner-Website/releases/download/v2.0-test/Mac-Cleaner-2.3.5.dmg" type="application/octet-stream" sparkle:edSignature="OTKN+/IpK6KtDAx/3KPRj5llyFWd03X+tSvxmUR1WTYn6hEDosCib5sBxoCQu3MupushLkhJFJGG2h7y2kj4Bg==" length="4235148" /></item>
 <item><title>Mac Cleaner 2.3.4</title><sparkle:version>14</sparkle:version><sparkle:shortVersionString>2.3.4</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
 <description><![CDATA[<p>Neu in der E-Mail-Bereinigung: Mit dem Haken „Endgültig löschen“ verschiebt Mac Cleaner die Mails nicht nur in den Papierkorb, sondern leert danach den Papierkorb in Mail in allen Accounts. Dabei werden auch Mails gelöscht, die schon im Papierkorb lagen, und das lässt sich nicht rückgängig machen. Ohne den Haken bleibt alles wie bisher. Beim ersten Mal fragt macOS nach der Freigabe unter Datenschutz &amp; Sicherheit → Bedienungshilfen.</p>]]></description>
